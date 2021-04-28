@@ -16,11 +16,11 @@ Modern digital devices are causing an explosion of digital media. Our research h
 
 ### Is Diffractor a media player?
 
-Diffractor is designed to help organize photos and videos. The goal is to be the fastest way to edit and search photo [metadata](../Metadata). Diffractor will play or view most types of media however it misses some media player features; for example no support for subtitles.
+Diffractor is designed to help organize photos and videos. The goal is to be the fastest way to edit and search photo [metadata](Metadata). Diffractor will play or view most types of media however it misses some media player features; for example no support for subtitles.
 
 ### Where is metadata stored?
 
-Diffractor can add or update metadata such as tags, rating, description, or location. It can also understand metadata added by a camera. See [metadata](../Metadata) for more information.
+Diffractor can add or update metadata such as tags, rating, description, or location. It can also understand metadata added by a camera. See [metadata](Metadata) for more information.
 
 ### Diffractor fails to update my file?
 
