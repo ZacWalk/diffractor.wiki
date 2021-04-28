@@ -16,15 +16,15 @@ Modern digital devices are causing an explosion of digital media. Our research h
 
 ### Is Diffractor a media player?
 
-Diffractor is designed to help organize photos and videos. The goal is to be the fastest way to edit and search photo [metadata](../metadata). Diffractor will play or view most types of media however it misses some media player features; for example no support for subtitles.
+Diffractor is designed to help organize photos and videos. The goal is to be the fastest way to edit and search photo [metadata](../Metadata). Diffractor will play or view most types of media however it misses some media player features; for example no support for subtitles.
 
 ### Where is metadata stored?
 
-Diffractor can add or update metadata such as tags, rating, description, or location. It can also understand metadata added by a camera. See [metadata](../metadata) for more information.
+Diffractor can add or update metadata such as tags, rating, description, or location. It can also understand metadata added by a camera. See [metadata](../Metadata) for more information.
 
 ### Diffractor fails to update my file?
 
-Diffractor needs to be conservative when updating metadata in media files. If it finds anything non-standard or corruption it will report an error. This is the safest way to avoid the corruption of important files. Feel free to [report problems](/support) with updating files.
+Diffractor needs to be conservative when updating metadata in media files. If it finds anything non-standard or corruption it will report an error. This is the safest way to avoid the corruption of important files. Feel free to [report problems](https://github.com/diffractor/diffractor/discussions) with updating files.
 
 ### Does Diffractor perform lossless transformations?
 
@@ -36,11 +36,11 @@ The Diffractor project does not collect personal information about users. Diffra
 
 ### How can Diffractor find files in a non-standard folder?
 
-Diffractor indexes and searches a standard set of folders. You can add additional folders in index options (control-F6). [More information.](/docs#search)
+Diffractor indexes and searches a standard set of folders. You can add additional folders in index options (control-F6). 
 
 ### I have purchased diffractor; how do I enable more index folders?
 
-To enable purchased features: click Buy in the menu. On the buy screen, enter your email address and click verify. [More detailed instructions.](/after-buy)
+To enable purchased features: click Buy in the menu. On the buy screen, enter your email address and click verify. 
 
 ![](/static/images/help.png)
 
